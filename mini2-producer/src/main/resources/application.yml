@@ -1,0 +1,16 @@
+app:
+  message: message succesfuly sent
+
+spring:
+  rabbitmq:
+    host: ${RABBITMQ_HOST:localhost}
+    username: ${RABBITMQ_USER:guest}
+    password: ${RABBITMQ_PASSWORD:guest}
+    # 5672 is the AMQP port; 15672 is only the management web UI
+    port: ${RABBITMQ_PORT:5672}
+    exchange: user.exchange
+    queue: user.queue
+    routingkey: user.routingkey
+
+server:
+  port: 8081
